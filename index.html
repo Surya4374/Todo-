@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="app">
+        <h1>Todo</h1>
+
+        <form id="todoForm">
+            <input 
+                type="text" 
+                id="inputValue" 
+                placeholder="Add a new task" 
+                autocomplete="off"
+            >
+            <button type="submit">Add</button>
+        </form>
+
+        <ul class="todo-list"></ul>
+    </main>
+
+    <script>
+        const form = document.getElementById("todoForm");
+        const input = document.getElementById("inputValue");
+        const list = document.querySelector(".todo-list");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            const value = input.value.trim();
+            if (!value) return;
+
+            const li = document.createElement("li");
+            li.className = "todo-item";
+
+            li.innerHTML = `
+                <span>${value}</span>
+                <button class="delete" aria-label="Delete task">×</button>
+            `;
+
+            list.appendChild(li);
+            input.value = "";
+        });
+
+        list.addEventListener("click", (e) => {
+            if (e.target.classList.contains("delete")) {
+                e.target.closest(".todo-item").remove();
+            }
+        });
+    </script>
+
+</body>
+</html>

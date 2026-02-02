@@ -1,0 +1,96 @@
+* {
+    
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+body {
+    /* background: #f6f7f9; */
+    background-image: linear-gradient(to right, #410a7e, #e60d59);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app {
+    /* background: #ffffff; */
+    background-image: linear-gradient(to right, #f70b70, #5cc939);
+    width: 100%;
+    max-width: 420px;
+    padding: 1.8rem;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(75, 186, 123, 0.08);
+}
+
+h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #ffffff;
+}
+
+form {
+    display: flex;
+    gap: 0.6rem;
+}
+
+input {
+    flex: 1;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #8f1818;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+input:focus {
+    outline: none;
+    border-color: #ce6969;
+}
+
+button {
+    padding: 0.65rem 1rem;
+    border: none;
+    border-radius: 6px;
+    background: #1b5a2a;
+    color: #ffffff;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #6cc57c;
+}
+
+.todo-list {
+    list-style: none;
+    margin-top: 1.2rem;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.7rem 0.6rem;
+    border-bottom: 1px solid #eee;
+}
+
+.todo-item span {
+    font-size: 0.95rem;
+    color: #ffffff;
+    word-break: break-word;
+}
+
+.delete {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.delete:hover {
+    color: #49504e;
+}
